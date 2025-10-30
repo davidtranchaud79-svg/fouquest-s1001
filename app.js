@@ -1,4 +1,4 @@
-const CONFIG = { API_URL: "PASTE_YOUR_APPS_SCRIPT_WEBAPP_URL_HERE" };
+const CONFIG = { API_URL: "https://script.google.com/macros/s/AKfycbweI6BPbUeSwY_dvaSS04-ztKW7-hMuMa9ZOQ2MRAkPI2HXBJZiNkBs2O95C9eqSYZ95A/exec" };
 
 function app(){
   return {
