@@ -1,0 +1,28 @@
+*{box-sizing:border-box}html,body{margin:0;padding:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto}
+:root{--bordeaux:#5A0D0D;--gold:#C9A227;--ivory:#FFF8E7}
+body{background:var(--ivory);color:#2b2b2b}
+.layout{display:grid;grid-template-columns:240px 1fr;min-height:100vh}
+.sidebar{background:var(--bordeaux);color:var(--ivory);display:flex;flex-direction:column;gap:12px;padding:14px}
+.brand{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.logo{width:44px;height:44px;border-radius:12px;background:var(--gold);display:grid;place-items:center;color:var(--bordeaux);font-weight:800}
+.bname{font-weight:800;line-height:1.1}.tag{background:var(--gold);color:var(--bordeaux);padding:1px 8px;border-radius:999px;font-size:12px}
+.nav{display:flex;flex-direction:column;gap:8px}
+.nav button{border:0;border-radius:10px;background:rgba(255,255,255,.08);color:#fff;padding:10px 12px;text-align:left;cursor:pointer}
+.nav .active{background:var(--gold);color:var(--bordeaux);font-weight:800}
+.footer-mini{margin-top:auto;opacity:.8;font-size:12px}
+.content{padding:16px}
+.topbar{display:flex;justify-content:space-between;align-items:center;background:#fff;border-radius:14px;padding:10px 12px;box-shadow:0 2px 8px rgba(0,0,0,.06);margin-bottom:12px}
+.date{opacity:.8}
+.lang{border-radius:8px;padding:6px;border:1px solid #eee}
+.badge-online,.badge-offline{padding:6px 10px;border-radius:999px;font-size:12px;font-weight:700;margin-left:8px}
+.badge-online{background:#def7ec;color:#03543f}.badge-offline{background:#fde8e8;color:#9b1c1c}
+.btn{padding:10px 14px;border-radius:12px;border:0;background:#eaeaea;cursor:pointer}
+.btn.primary{background:var(--gold);color:var(--bordeaux);font-weight:800}
+.grid{display:grid;gap:12px}
+.kpis{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:#fff;border-radius:16px;padding:16px;box-shadow:0 2px 8px rgba(0,0,0,.07)}
+.kpi-title{opacity:.75;margin-bottom:6px}.kpi-value{font-size:28px;font-weight:800;color:var(--bordeaux)}.kpi-sub{font-size:12px;opacity:.8}
+.form{display:flex;flex-direction:column;gap:8px}.row{display:flex;gap:8px}.input{padding:10px;border:1px solid #ddd;border-radius:10px;background:#fff;width:100%}
+.table{width:100%;border-collapse:collapse}.table th,.table td{padding:8px;border-bottom:1px solid #eee;text-align:left}
+.table-wrap{overflow:auto}
+@media (max-width:960px){.layout{grid-template-columns:1fr}.sidebar{position:fixed;inset:0 60% 0 0}.content{margin-left:0;padding-top:72px}}
